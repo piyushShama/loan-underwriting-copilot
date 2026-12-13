@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: loan-underwriting-copilot
+  threads:
+    virtual:
+      enabled: true   # Java 21+ virtual threads for request handling
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
